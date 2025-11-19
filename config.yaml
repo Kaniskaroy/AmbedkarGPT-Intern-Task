@@ -1,0 +1,7 @@
+# Configuration for AmbedkarGPT-Intern-Task
+chunk_size: 1000
+chunk_overlap: 200
+chroma_dir: ./chroma_db
+collection_name: ambedkar_speech
+hf_embedding_model: sentence-transformers/all-MiniLM-L6-v2
+llm_model: mistral
