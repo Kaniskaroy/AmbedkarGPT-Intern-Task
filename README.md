@@ -1,5 +1,11 @@
 # AmbedkarGPT-Intern-Task
 
+
+[![CI](https://github.com/your-username/AmbedkarGPT-Intern-Task/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/AmbedkarGPT-Intern-Task/actions/workflows/ci.yml)
+
+A high-impact Retrieval-Augmented Generation (RAG) system built specifically for the  
+**Kalpit Private Limited – AI Agent Development Internship Assignment**.
+
 **One-liner:** A clean LangChain + ChromaDB + HuggingFaceEmbeddings + Ollama (Mistral 7B) RAG prototype
 that ingests `speech.txt` and answers questions *only* from that text. Designed to meet the Kalpit Pvt Ltd intern assignment.
 
